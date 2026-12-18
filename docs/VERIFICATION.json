@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-30",
+  "source_python_ast_preserved": 152,
+  "cpu_release_tests": {
+    "command": "python -m pytest tests -q -p no:cacheprovider",
+    "passed": 21
+  },
+  "shell_syntax_passed": 3,
+  "python_ast_files": 154,
+  "sensitive_literal_candidates": 0,
+  "scan_scope": "Heuristic local literal/path screening, not platform SCA or STC approval",
+  "gpu_inference_run": false,
+  "training_run": false,
+  "dependency_install_run": false,
+  "component_tests_requiring_torch": "not run; packaging environment has no torch",
+  "source_snapshot": "One remote inference-capable snapshot; no original private Git history included",
+  "review": "Reviewed source selection, local import closure, numerical AST equality, portable training config paths, launcher failures, sample provenance and attribution before commit."
+}

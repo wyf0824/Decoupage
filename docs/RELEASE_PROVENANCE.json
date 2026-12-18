@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-30",
+  "source": "One inference-capable remote research snapshot captured on 2026-10-29; copied from the prior delivery archive.",
+  "recorded_source_git_head": "bd208d5dfba0059e68ea223b2f2777aa5830021f",
+  "snapshot_includes_uncommitted_source": true,
+  "input_archive_sha256": "b37f0586c7ee9d81579a8fe747250ecc4ad968b07b79f76ff28abbbde5b0ec8f",
+  "license": {
+    "upstream_url": "https://raw.githubusercontent.com/Lightricks/LTX-2/refs/heads/main/LICENSE-2",
+    "sha256": "c325da090976a313b214bf0d6a1738003b96505c01c46043e80edc200a72c147",
+    "retrieved": "2026-10-30"
+  },
+  "selection": {
+    "core_trainer": "Complete source packages from the same snapshot; selected training/preprocessing entry points.",
+    "pipelines": [
+      "ltx_pipelines",
+      "ltx_pipelines.a2v_attention_recorder",
+      "ltx_pipelines.a2vid_two_stage",
+      "ltx_pipelines.decode_saved_video_latents",
+      "ltx_pipelines.distilled",
+      "ltx_pipelines.ic_lora",
+      "ltx_pipelines.keyframe_interpolation",
+      "ltx_pipelines.latent_artifacts",
+      "ltx_pipelines.retake",
+      "ltx_pipelines.ti2vid_one_stage",
+      "ltx_pipelines.ti2vid_two_stages",
+      "ltx_pipelines.tiv_multi_csv_v4_audio_dual_audio_latent_null",
+      "ltx_pipelines.tiv_multi_csv_v4_audio_sparse_self_cross",
+      "ltx_pipelines.utils",
+      "ltx_pipelines.utils.args",
+      "ltx_pipelines.utils.constants",
+      "ltx_pipelines.utils.helpers",
+      "ltx_pipelines.utils.media_io",
+      "ltx_pipelines.utils.model_ledger",
+      "ltx_pipelines.utils.res2s",
+      "ltx_pipelines.utils.samplers",
+      "ltx_pipelines.utils.types"
+    ],
+    "excluded": "Duplicate training tree; historical launcher/ablation/debug pipelines; real dataset CSVs/media/weights; internal research logs and storage paths; credentials and git metadata.",
+    "examples": "New fictional workshop prompts authored for this release."
+  },
+  "inference_model_logic": "Preserved; release edits add provenance notices and normalize internal path literals.",
+  "validation_limitations": [
+    "No CUDA inference/training run for this branch.",
+    "Dependency installation not rerun; component tests needing torch cannot run in local packaging Python.",
+    "Security and software-composition reports are produced by separate platform scans."
+  ]
+}

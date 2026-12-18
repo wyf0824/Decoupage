@@ -1,0 +1,40 @@
+id,text_prompt,visible_speech_state_prompt,timestamp,shot_cut_frames
+workshop_60s,"[VISUAL]
+[global caption] Two engineers test a small desk lamp in a quiet workshop.
+[character1] An adult engineer wearing a blue shirt.
+[character2] An adult engineer wearing a green jacket.
+[per shot caption]
+[shot 1] [character1] faces the camera and speaks.
+[shot 2] [character1] listens alone to a voice off-screen.
+[shot 3] [character2] sits beside the desk lamp.
+[shot 4] [character1] and [character2] look at the illuminated lamp.
+[SPEECH]
+[global caption] [character1] has a clear low voice. [character2] has a calm higher voice.
+[0.0-10.0][character1] We have finished assembling the lamp. Let us check it carefully before we turn it on.
+[10.0-15.0] <NO SPEECH>
+[15.0-25.0][character2] The cable looks secure from this side. Please try the switch when you are ready.
+[25.0-30.0] <NO SPEECH>
+[30.0-42.0][character2] The light is steady now. I will write down the result in our notebook.
+[42.0-60.0] <NO SPEECH>
+[SOUND]
+[global caption] Quiet workshop room tone.
+","[VISUAL]
+[global caption] Two engineers test a small desk lamp in a quiet workshop.
+[character1] An adult engineer wearing a blue shirt.
+[character2] An adult engineer wearing a green jacket.
+[per shot caption]
+[shot 1] [character1] faces the camera and speaks.
+[shot 2] [character1] listens alone to a voice off-screen.
+[shot 3] [character2] sits beside the desk lamp.
+[shot 4] [character1] and [character2] look at the illuminated lamp.
+[SPEECH]
+[global caption] [character1] has a clear low voice. [character2] has a calm higher voice.
+[0.0-10.0][character1] We have finished assembling the lamp. Let us check it carefully before we turn it on.
+[10.0-15.0] <NO SPEECH>
+[15.0-25.0][character2] The cable looks secure from this side. Please try the switch when you are ready.
+[25.0-30.0] <NO SPEECH>
+[30.0-42.0][character2] The light is steady now. I will write down the result in our notebook.
+[42.0-60.0] <NO SPEECH>
+[SOUND]
+[global caption] Quiet workshop room tone.
+",,"240,480,720"

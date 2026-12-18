@@ -1,0 +1,15 @@
+Decoupage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation
+
+This distribution contains code based on Lightricks LTX-2 / LTX-2.3, including
+modified inference, attention, conditioning and training implementations.
+Upstream: https://github.com/Lightricks/LTX-2
+LTX-2.3 model: https://huggingface.co/Lightricks/LTX-2.3
+
+The included LTX-2 Community License Agreement applies to covered upstream
+materials and derivatives. Original notices in source files are preserved.
+This project does not represent endorsement by Lightricks or Google.
+The Gemma model and other dependencies retain their own applicable terms.
+No model weights or training datasets are included in this repository.
+
+Each copied source file carries a release-modification notice. Original file
+hashes and release edits are recorded in docs/SOURCE_MANIFEST.json.

@@ -1,0 +1,34 @@
+id,text_prompt,visible_speech_state_prompt,timestamp,shot_cut_frames
+workshop_15s,"[VISUAL]
+[global caption] Two engineers test a small desk lamp in a quiet workshop.
+[character1] An adult engineer wearing a blue shirt.
+[character2] An adult engineer wearing a green jacket.
+[per shot caption]
+[shot 1] [character1] faces the camera and speaks.
+[shot 2] [character1] listens alone to a voice off-screen.
+[shot 3] [character2] sits beside the desk lamp.
+[SPEECH]
+[global caption] [character1] has a clear low voice. [character2] has a calm higher voice.
+[0.0-4.0][character1] The lamp is ready for our test.
+[4.0-6.0] <NO SPEECH>
+[6.0-10.0][character2] I can see the light from over here.
+[10.0-15.0] <NO SPEECH>
+[SOUND]
+[global caption] Quiet workshop room tone.
+","[VISUAL]
+[global caption] Two engineers test a small desk lamp in a quiet workshop.
+[character1] An adult engineer wearing a blue shirt.
+[character2] An adult engineer wearing a green jacket.
+[per shot caption]
+[shot 1] [character1] faces the camera and speaks.
+[shot 2] [character1] listens alone to a voice off-screen.
+[shot 3] [character2] sits beside the desk lamp.
+[SPEECH]
+[global caption] [character1] has a clear low voice. [character2] has a calm higher voice.
+[0.0-4.0][character1] The lamp is ready for our test.
+[4.0-6.0] <NO SPEECH>
+[6.0-10.0][character2] I can see the light from over here.
+[10.0-15.0] <NO SPEECH>
+[SOUND]
+[global caption] Quiet workshop room tone.
+",,"80,160"

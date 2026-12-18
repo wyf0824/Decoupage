@@ -1,0 +1,1180 @@
+{
+  "sources": [
+    {
+      "path": "packages/ltx-core/src/ltx_core/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "9c490f84d0d8832100e604a3b3f07d8f85f6de75abe42e6d88380afaf4551b98"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/__init__.py",
+      "source_sha256": "319cdb78afb9d95413d0da0cd4c96afeb1b4dd3d1f4cf6aa30c838f03bccb393",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ca9017fb4e22d7710d3077f7b0b398288ed5c41b1f27b1f9ccdef9acc2f0f27f"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/diffusion_steps.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/diffusion_steps.py",
+      "source_sha256": "0c9609ee94862fbc0a5d1d7c708ed8808616615edbf1d39f6138d91e501f4d15",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cd1feb7cb3ba3806358f2e29ce8e23a93e35d61140337cd7f9c157a1179a668e"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/guiders.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/guiders.py",
+      "source_sha256": "21f41fb77fcea2567ddcc833a8a757f8c6bcf794d53263c0b8d48ad7821d5069",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "66b51c4114743da00b7de62f487804223d93e77a23c30f32b517b80b15a7abbc"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/noisers.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/noisers.py",
+      "source_sha256": "b7764741bba285c5d6aa1c6045ee6fddda20f19ef177ca7ebb882fefa07e848d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6ca35a653e49d68c7b5d476ed16d5f3c8087dde518e04e1ece7e85326406d9d3"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/patchifiers.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/patchifiers.py",
+      "source_sha256": "65ae83be774f1c10dbda5de16891d2a2554207da27e9bd1017468cdc39b4a07d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "e0a7b7f422101592995f279aa7ec2f5d0dc1e633294d731d8b5038fd70061290"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/protocols.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/protocols.py",
+      "source_sha256": "d1d79c9507c57b786ff752aedc8fc988b24895ef81eb95f31506cdcb8253dbc3",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8fb8b40e1d4a6a6f598142310f9a24e95f0774edb4dc0bf9be180ec219a0ce2e"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/components/schedulers.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/components/schedulers.py",
+      "source_sha256": "ca318b9e9d0e3166e7085b8abf1950a2851790f9427bfdcb8e825cc6a8d06be4",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "854e659d641daf61ad96063d24877d2a4e87178490dc9538f3ebc025e6443b1b"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/__init__.py",
+      "source_sha256": "3578950f1ad0e341bfec17e5b233f27566fc0ec6ea2ae8abd47bd1b1f2f1b5ea",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "442890169a6f8c894bac41393d36bbe48357e29637ba2d79f086d1aa97543d88"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/exceptions.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/exceptions.py",
+      "source_sha256": "fb618772f349090b17cee84e28f862a42b5273b2da2e9f50f94c9a44692c0585",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cc4720d4b9ff0487e4c40d177aa9e578cf76344bb147c4556bedae115ec59073"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/item.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/item.py",
+      "source_sha256": "0b081dcbb0050dc5e56e8dc89bc5732f6abcf2bbb16ad6f4711c9314862d8509",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "99cca044d87d53fa8fe32a03a4d2207103d27bc89f3c4f2cad4f28acfd2faac8"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/mask_utils.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/mask_utils.py",
+      "source_sha256": "2f401b1ec81dd56646d9ead6f1bbb08def409976761d7a743c7d2fa11b01e6a3",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f55624bd5ec241bfafa86f051d1dc81330df4896a77e8d06693408ac0d766f66"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/types/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/types/__init__.py",
+      "source_sha256": "ab76085b0ad0330d89b1d02666f4c0bd2ff508ecab1e845ca716180fb5a7e441",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8b63f7adb7d439a3fa5d40177f9f79f4f8d8fbdb16dd3167b278a4967764a0e6"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/types/attention_strength_wrapper.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/types/attention_strength_wrapper.py",
+      "source_sha256": "370279deb618d63d7bdf3d71e6b83fa6fcbdc071cb5d631a51f767c1f4d5dcc6",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "d262552c0f2f3a4fb4909584788e2fcd007c6d37dccd2e19f2360a65f6095d80"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/types/keyframe_cond.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/types/keyframe_cond.py",
+      "source_sha256": "813c0cc368e86a8d56ce10056fb9bd908640889ee484c639405fa9cece4228b9",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a1cdd1e2a7b3cede7049eb895b9c6b653966c6473463afe437e4da2242cacc61"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/types/latent_cond.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/types/latent_cond.py",
+      "source_sha256": "96cb70f92cfdc934ace8432238aba7aaba1704feacec73b549269bacc1b4abeb",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "2d9e58d9a20bde1f4c8e644b45adbd1b048bbe2d2384c9ee3eff33337bf92796"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/conditioning/types/reference_video_cond.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/conditioning/types/reference_video_cond.py",
+      "source_sha256": "ce61121ec2ffd22dca7a8f14d1c490387f68c76ea012f668892bb6863ee9503b",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a70fea161cb2527546c2dd9a300d0cab10356f951edc9c00d2c304623db5cbef"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/guidance/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/guidance/__init__.py",
+      "source_sha256": "87d78713485160abab95edb4eae52a4a65d037e1f4ab26369fa228ef4e8b294e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "646ef4ead442a9c24d64687c3c8a05dd80b20676da88ef1f8f624fca3bf34412"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/guidance/perturbations.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/guidance/perturbations.py",
+      "source_sha256": "a78a5b105e8fbbf4bcd793572997f70d134adae55745f3ef1db4e0763168a820",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cc1abff48d43c575f910144689f337929ba9509c603e93f843e8ef9fb34792ea"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/__init__.py",
+      "source_sha256": "14d949755009633f1cb70f309b8f2cb6e7be12837acef0f087e50b28c00271a8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "81a63c626297e79b2b4cedcb445f2b683af675c801d26058c249548bda7c6312"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/fuse_loras.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/fuse_loras.py",
+      "source_sha256": "bd4756d26cfc809131753f0dc30301b220ccfeb679457f8cf4e27ff8359f076a",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8b7eaeb65a987a3a9842aec1a38f4df9c5054825bfcf40a4476025a77a3e8f80"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/kernels.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/kernels.py",
+      "source_sha256": "6bf2fbbdb066308efe33ea5b0bbd3f6ca2fdeea68edb903210feb1524bb7f134",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "726bb707426aaa9625a1221b1bc7fe62aa6c915f4af5dd364bb1fee8b9878b8d"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/module_ops.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/module_ops.py",
+      "source_sha256": "70f4a23a285fd174ddeec90580d0f73322f51ea72c54a40a57a1c99911196db8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "59926d8e564815c2bfd45e20f8606e338f3a3271054a831fe3cd0b6c3d6e40a3"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/primitives.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/primitives.py",
+      "source_sha256": "13cdf0fc44036312a2bfaf4d4761b94bacb0b94eba737cbbe74238410669dd36",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "983b141f62e9908636749858bfe4337f0f44b31640ed0d68424dc4aad94ac663"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/registry.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/registry.py",
+      "source_sha256": "fc61a22fc6644d9b5e7a0c946993c74c58e89779a3089c94381addb3237c7d8c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "caf59d4ab965dff5004b6c6136f0db5dd86b6e74ac224326bb2bf0ac117f26ae"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/sd_ops.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/sd_ops.py",
+      "source_sha256": "a19760beb01f97894c9ad466ef61c780571881c6526d70371ea40d6cef038cc2",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "dcbf3874fd19facd29cc5ebcd1b462ad35ec9377d730e56be4fb3342e748e0fd"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/sft_loader.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/sft_loader.py",
+      "source_sha256": "66999542a48e4899cf6dbe04ef490f5fe170d6c8e9034ad08447a62da4b55759",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6c60178aad71489b70ea819238242fe0ded5441d897c0273acd73eab6028fd55"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/loader/single_gpu_model_builder.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/loader/single_gpu_model_builder.py",
+      "source_sha256": "128b3ef6f19b369c8651cc1a8a46b7e29922e81d4dcb749ece70f4d890fd5790",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6ade14cae963e5544a7178cd05f6af8088d5cb570a358407e077f7a1aec85cc6"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/__init__.py",
+      "source_sha256": "1403e9f983f414b7f8428410e6c197082ecd1d9fcb9b2dec3326be099c078b5c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f788623e0e1e98cdba9de3373f816e0cd1fd0a0ad3a5decffbfd81dc2ea52b45"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/__init__.py",
+      "source_sha256": "3741027ec23edb22148eb939b3f2343bacb3b153d807e153f344d1f6e5a2ea44",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "0c4a4868d042f936970050a4c88bb5760d61c42f5e7fee19c3a01817f65023b5"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/attention.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/attention.py",
+      "source_sha256": "8e6d04197b2d92f409e555261eca7be1c6fe177d78c80d3c806d44a2d41d7918",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a98f03c514f37ce992554151d17988537c06a37c76f64116504df370865fae84"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/audio_vae.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/audio_vae.py",
+      "source_sha256": "61045a649458b8b4987dfd3360c5e36b7d112c86ad594157b2b95f09f38ba0bc",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1610d39934e9cc5c083ba8fcceed4d3e34cd6c68156f73335958cb1b11071a0e"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/causal_conv_2d.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/causal_conv_2d.py",
+      "source_sha256": "739a4793d9418df48b440b2820decbc95ad4a5d8aa878cc8a65a8fc5d1c4317c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "194d4569cb47cea8d491c42b9a27d58079981e636fc0f75f688cf3816b7106c1"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/causality_axis.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/causality_axis.py",
+      "source_sha256": "3d37e5bc06ed13c689c822efd25bc8a4743ea2919281cbb0780623a4b3c752a9",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "45ca942c5e125d951f866e733a2d6d9c2c4f4d873d06fc528cd88b1f6a20cf82"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/downsample.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/downsample.py",
+      "source_sha256": "9835e1b0b55463a2b9edc49fb73e628ab303d37cb714c32bc6db10436f8531aa",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4bbb77598fa9bf8fa8bdb0e1da145127e66592c79458536f8dabc505e2230826"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/model_configurator.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/model_configurator.py",
+      "source_sha256": "18a156c81e8a496682d0a41753809bb55c3532f7d3aae6c0562964c56661c65b",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "47a713884418c1de9a29a447ad09439a7dde9cac47a95cb625ee65777f3041d6"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/ops.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/ops.py",
+      "source_sha256": "5897dd6089e3f0dc7192f36d6bdba09267bed01e55a744aeb15ed605a7311478",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1fa4b5371b5e8dfbe93342ed4a29968d0ce02b1176686688fb8d1b0882bfdc8b"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/resnet.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/resnet.py",
+      "source_sha256": "00e571dd7f78ba455d94686b8cf1c8610cf24da09167a62fb2e2c4e3d8117c0e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "0acd7e0b6a9985ca26cb643bb89a273ffa1c5683275f3ae0122bf6b987b96843"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/upsample.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/upsample.py",
+      "source_sha256": "40dea5e410aa17eb1c070d42a2b13d3da010beef5823170f5549af4068607c5f",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "19de7f27c5c69ec730872da1049a3af755efc1ddfbd6e26a439794706cb1520a"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/audio_vae/vocoder.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/audio_vae/vocoder.py",
+      "source_sha256": "9f4333b92ebe441133b7513d1756ace2f8dd853af094ae89394de6e67259ea04",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "e23e43e368fd42dadf429fddaa5987023dec29f0e5d0b02398e46705563b4ed9"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/common/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/common/__init__.py",
+      "source_sha256": "8b04d2684dd4e483ae35d08dc475c664a4ca6bdea44d5723c4ffa5e7b0083f70",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8fb5eeb0a675914b8210487b51feed475e2d36fe6cde4e9c620d40beb218d26e"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/common/normalization.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/common/normalization.py",
+      "source_sha256": "e0cc7179f1e00d8a517c8c8a61ee0f2f8dd6476fe21c69175b9fd57bc35e840b",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6a195fe77bd5f46d22263ecd8fcf39daf5de5d8258310ec100d97349087ef20f"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/model_protocol.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/model_protocol.py",
+      "source_sha256": "6722def2769fd92a79e5e31b6846085688cfefdcca8cbfe1b95963f79f1c6dc0",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a6692ee96f8356d806ced9118f367cf3584abb942929778d79b3d512539f6ed4"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/__init__.py",
+      "source_sha256": "870d22c64a7e7590d547249ddb8cf43b3feb1eebbe45768de44f1d37b34f39b1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "87e1ebcae9e74c3c776c778794186be6dcb035faa02d80bdc71207e5f70aa8a7"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/adaln.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/adaln.py",
+      "source_sha256": "87be8b1ec9b1395156d2e0f22834ed993af31d684198109d33e61c68f53cd065",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "bcb958e23af0314663648c8cef19111febf0f343c25e2f5b4e6914febd780978"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/attention.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/attention.py",
+      "source_sha256": "abdd672acc1d5955fba0f8a6ac50461a77bc210139dcf52db005af7aa887e993",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a0eb13ce73cf07f4e75cfe100a941c786a0933596df88bd689d317d8b923bc48"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/feed_forward.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/feed_forward.py",
+      "source_sha256": "e2616cd5d64a01c2429d193426a7ca6122caa00de66208175c80551ac0bed9bb",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ead29ddac2641f1fe952736c7088ecfa9b3e11f6c1a9f1447341c89ce30880aa"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/gelu_approx.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/gelu_approx.py",
+      "source_sha256": "411cda521697663f14142fa7b3108cdc43bcc9392f5c8995e5b154a880cab8d8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "999cbeb120b2553fb88ed74f966aadf30c7c7cf427e17e3423e20271c99cb55f"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/modality.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/modality.py",
+      "source_sha256": "3d411aa318439bb996483df7e66f79c5e9ac2ec3505ff34865b4cd8f03cb2cdf",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ea4725ab5c3ba13859728239da5da9d4ae99ab06f71bf171d46400593b129500"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/model.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/model.py",
+      "source_sha256": "3ae8a4621aab3794fe281ad5be7897b93b27b238329e249d675dbcdad000d4ee",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "d2e7c112a82d38285aab6bceb8eb6c509dd73f369f22fc6b4efd72817dd2b671"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/model_configurator.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/model_configurator.py",
+      "source_sha256": "82bafc186ce19dd97ce54c331ee67a8f4a63f69d3587969a403472120c10370d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "5dd50bcb69e4d941e717ec08d807864f5ac8e7fa6d8573407771ea18f9470334"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/rope.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/rope.py",
+      "source_sha256": "5829640c65338f7e6ac69528222108c3cf74bac617067497e8cda19b6e8ef871",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a7ff1fe6e3c07fd9833869b1b6cff3da6e3ae11ffbd7c54c9651ffa98a3c9d98"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/text_projection.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/text_projection.py",
+      "source_sha256": "989cd23bfd6491328625a5850f8212afda855418570f1059b20377415b8b2e7a",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "7f43053ec34fe63dc5c1e70183dfa9d34673aad3d66f19d7a765deabb3353f85"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/timestep_embedding.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/timestep_embedding.py",
+      "source_sha256": "3a75ff5ef6231bed408f10279a4fb3f0b76c7b027ebaf0aae8c0255fb5338b97",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "9a4486c0355a95dfea2a90406c03d72049a6c1b56fe7ac3d24dc20945412b82d"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/transformer.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/transformer.py",
+      "source_sha256": "8c1f8e9dc79c14eb85651849fff7c9ba102f163b8dd5a0945d80875b1a085c57",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "7660379824a45d60f059b5b25bc18c4992313f33a14bcc433eb8fffe13b58633"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/transformer/transformer_args.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/transformer/transformer_args.py",
+      "source_sha256": "b639596a4cbf1f0edeb064ea8a916c29ee5b108c332da9d8c1d00772442553ed",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4268c4bbef3d56784a80af9aacfbb3fb2d78f59070be7655c7a9840dd7064400"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/__init__.py",
+      "source_sha256": "0b45fe1ac690abd8b60c626c6777649faa46bddb94052b9f308623e8e01bbe82",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "77444320644ea7ff37ce481c03fa2c91144bf6aabb90dfef594d7f109c931cfe"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/blur_downsample.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/blur_downsample.py",
+      "source_sha256": "e0a33bee6f7e747b23894217f8c5eb37abfd76044001d80b5e5b6dd0a5d58107",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "d1e54446684168fb1455b4794a24b8af82d07a99f0dcd2bcc0caf1ec6f3024bb"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/model.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/model.py",
+      "source_sha256": "bd20f50bae5c640b33dd481bf912003c88d7c0420933c9f87ab8349cd359328e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "13f65410422fa6508f28786df0f803d995a3806e4dcd8c61fa6ac242188c65ba"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/model_configurator.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/model_configurator.py",
+      "source_sha256": "144556893c1ced2f1a211bc41e19ab06362668ab2758c39b09c7a92c76f1437e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "2b35e9aba908b54f5a7e5227eb98f56bb940019ce29acce935a242568fde2f74"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/pixel_shuffle.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/pixel_shuffle.py",
+      "source_sha256": "b5d7f2848ee36b7d11eb1d7db9dd924ba8bc8cbe7a74376b51924216653916d8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1dbd84fb7c1bd046e1dca06eb47fa4e6847e24fbe7c61e9f9dc60300a53dd3ac"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/res_block.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/res_block.py",
+      "source_sha256": "721bd9ba693081956951218bf09b13d293160f70cbf01d77fbff860c63cd161d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a4440882b9b8ec7475626f3fe29b692571483e5bd7279ae679f72ac971112ed8"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/upsampler/spatial_rational_resampler.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/upsampler/spatial_rational_resampler.py",
+      "source_sha256": "7053d186f03c3905a0cf17da703df757e436f23b21271045eeca319a81bc15c7",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "0ed0066401cab341a7124c0b2fad421d6edd79fe2c0b829ddb36b016ee31120a"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/__init__.py",
+      "source_sha256": "d38cbcadf79c02ea67e3463a760e79ed6b65cb19c56f105ebb4682973d5e1fea",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "039d53bd5fc0e392d6be88a9d9f46dc47f521d0b6358df115cbf6073d984de95"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/convolution.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/convolution.py",
+      "source_sha256": "593eb8ab8e7290a25f665f3088a2f67c3583ce8ce6c56912b2a61d4be170e060",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4a68de833dd2a41f62c0d63dbd8e859771a8e54ca7a1599f86a478fbf7461c03"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/enums.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/enums.py",
+      "source_sha256": "9e9f9fc83f0f76ab1022576a52c65b5ba8dc99f5ad872e7de372333479d3bedd",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "61ea3986d7f30a281661ca77f795e88b8d6766b8cc4b2d654fa427b92cfa0e11"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/model_configurator.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/model_configurator.py",
+      "source_sha256": "4f2360b7d7d3ab70b98c512358c33057cd2c3bf978e6c5867dacfb3ebdabf6fd",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a9d8ada116cba534332e2fe27736b9601b50cf58e71a968538630c81e582d7e8"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/normalization.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/normalization.py",
+      "source_sha256": "f89acdf4e98d01c343b4891e31b2be83a4cc5c148b1a8bc1eb5e07d5b717c8d9",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f7892e688413293fe221976fe85a475c78fcd344e5e00ee81a77523790e096c5"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/ops.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/ops.py",
+      "source_sha256": "c1e0dbd37bf9131d2f2589d4d712e4224de067fb0b9d370424c2449dded6e02d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6d2c6666a724eaf06af605614b3b68c83b2213300ab2b81eec6c8faf2fa9cd70"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/resnet.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/resnet.py",
+      "source_sha256": "347924a483610c3fb66da2dc8dd2d9ed323cb6b8fe8d43b44f587323e1a7b852",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4d19c608936e99d771d1098f004d362d57e23e6553378b38404c9d2d01cebe9a"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/sampling.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/sampling.py",
+      "source_sha256": "1dea756da9269d1552c0659c63cb88d960d957e7b54605f762113497aea0a614",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4ffab642ea65324cb500e274d0cf1259717b47c23943a35a19b29ad844df0d23"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/tiling.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/tiling.py",
+      "source_sha256": "c3bd9e9de8935e5b18d38c490d0734d35d466780553cd32bff8f07af860f4def",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "d19c5db4ada32d99dc4f119cbf3b848112a2d3108ce24fbff013806183415d1c"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/model/video_vae/video_vae.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/model/video_vae/video_vae.py",
+      "source_sha256": "0d83a1c1c92b5d33a7e3eba666223bd536f3fc03da4362a4d4a01a6c1acb78e9",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4cee3b556220956a0c7d2feb3fe1246e93293fcb09839f9cafc3516463fdb36c"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/quantization/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/quantization/__init__.py",
+      "source_sha256": "4e8dd9f754ababd30ecaf4d81e1adc3747e6d17cc60ae26ad84e1f5a09d8d84b",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "e5744223acab2e412a9fc48c1def0132e621e44b95722cbdeaaccd97383c89f0"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/quantization/fp8_cast.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/quantization/fp8_cast.py",
+      "source_sha256": "47f8f6cc18772dbc65ce2d39ef91e406b7d97a209ef0d9832a0365e17b77670f",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "3181b26f9ce21dd454fc454ee05dd1ce8a52fa6593588e9c1e316390ed2a42b3"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/quantization/fp8_scaled_mm.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/quantization/fp8_scaled_mm.py",
+      "source_sha256": "7ba65cc70cf22b61aec905efa5a38636e66b898ad27836350f416e958d6e5ed4",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a9e410561873067c186ecb22b9113b4cd2b2504904c21a78ad75ff34ab9e69e9"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/quantization/policy.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/quantization/policy.py",
+      "source_sha256": "3bc710654017eafb83174460e410caee0600bb424f599b2e135d0d249f55ca65",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cb696bd066bd533d000c8ec45b7a6fc6cbe3249328a5d2a73bfcef79ddf49ba1"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/__init__.py",
+      "source_sha256": "c2d22b6df4c2298cdd872ded0636c4c710e7b52a638eac7df4bee330c085cc16",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "3f6e00fd4199243f95ea41757cebd2dcbb425844fdd10d396d94b1dc73584226"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/__init__.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/__init__.py",
+      "source_sha256": "bd71e87ee57ba89ecaa1c9434a640ac49f8ca9db1886f182119d62fcb97e54ce",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "dea12bfcb882137d35a79deef72717bdeec3a9e2273cf6714941be414c7923cd"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/config.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/config.py",
+      "source_sha256": "872886f10c0314ad7872c16b9c1a5df048589fa28b8937b5e32e2c1376963fef",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c4d0a6a60f616490ecb7917a98b8c57705959a78d7cec525d32f98c89f08cfed"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/embeddings_connector.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/embeddings_connector.py",
+      "source_sha256": "e86b0dd3b09b391eb3aee6629c85c3494d54758513cae9e9faf0d31b02317839",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "eb09ae5620b803607d17b5776f60d16c90c11871d11b088980b36721dc0b5a96"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/embeddings_processor.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/embeddings_processor.py",
+      "source_sha256": "9353e27d3e70d30b1686096ba95ecc42a2eac3c354a2b561ee34f710f8412c8c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "488f74a308b7cad55f041680ee7e477a6ea25ecc670d96d9f74fa157109b9c2b"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/encoders/base_encoder.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/encoders/base_encoder.py",
+      "source_sha256": "be97c98ff8ff59b29e6fd9e272c0ae6543fdc2e545613a33fe5f8096df479dc5",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "b65928e45bec9747f0a742764d25d387a405deeee330ebe3dee411655e90d568"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/encoders/encoder_configurator.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/encoders/encoder_configurator.py",
+      "source_sha256": "0bd43b5978a92d2ca07e98483f79d2a6f046691964912b77262de7d1db28cdf7",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c644a7cda8d8b17a7acd6262c6e5d8af5c67f1611a630f5240666cbcf1cf80d0"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/feature_extractor.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/feature_extractor.py",
+      "source_sha256": "57f05094914c43134314f7c509e0b041d321fac39b04c24ce7a956a2e21b1543",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "666f86be95e59b00369dcb2d6d78395c8fb3591034ba636bee960794c733f5c5"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/text_encoders/gemma/tokenizer.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/text_encoders/gemma/tokenizer.py",
+      "source_sha256": "a571a44241f0826c5646ba0ed1504937cded0e73892e707770dfd832c2441457",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "9fa39a27f1d1f462f6e08f9e8b5ab5e0061a8e95eb4e1aa7f29ddbb58810bbad"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/tools.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/tools.py",
+      "source_sha256": "af125b03a369db2e04e6eb5a4ab62806c8d4da2d98376da9c4a41dd1c5ab3831",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8800113af2b6a01bce1e00d5829a24db3bfa1f32070ee970f9fa8d0a578e7eee"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/types.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/types.py",
+      "source_sha256": "9ffe53c83caff7c401f958ea773d19610143b587dd1887d270b4efdafba28ff4",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "3eac281c5be4b51ffe84615082103ef5bef84ade3b68b9379080c8d00c44f331"
+    },
+    {
+      "path": "packages/ltx-core/src/ltx_core/utils.py",
+      "source": "generation_source/packages/ltx-core/src/ltx_core/utils.py",
+      "source_sha256": "d4acb090aa380165e47739ec5c9dc89d58e9ab2b20e7db06c45c1c7554ab4810",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6ad2e28420fc996f8ca4b13a6f9ec4a8f60ba4be71efdb513c55564faeb558f1"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/__init__.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/__init__.py",
+      "source_sha256": "367ebbcbaa8f75e022357772cb543f842fb43249d20ca3d4ea2d81ff5e4aa24f",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cc8676eb90ca4896c813996a0c64e243d72e8bbe4f16ba2b8c50c5246a97a113"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/audio_speaker_conditioning.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/audio_speaker_conditioning.py",
+      "source_sha256": "965721e33c5e262dab14e8e43b70d6f1916f86c99aeb2b94beae08ac15d1c1e5",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "54f05cebe62f6a81655d91546965ad90edd8c1709f9808a58e4671920d6cfef7"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/captioning.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/captioning.py",
+      "source_sha256": "989e438e6d66b4a6b7ee590b9830a796b7f9b5627611112825b486d832d93831",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1908a049ad2142bcc5da4b339fda592aeec97a4b8a1d2cbf439d400fab38d867"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/config.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/config.py",
+      "source_sha256": "ac6424f40448ce8b892f73a0c308f667e61cc35bb873fc60e4a652435cbb19b6",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cd9854e08ebcb665b5ebd58bc566e2030e37fe5e346b79f5b6ee224d7c6dc514"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/config_display.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/config_display.py",
+      "source_sha256": "0ff0d41aff7937c3d8561941cfafb1416813d3a75258c193f15d31ddddc7ae68",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8364f9d006130f75315973efc5b11f7c6fb572d247fe2e45e083917f69a18f18"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/datasets.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/datasets.py",
+      "source_sha256": "e54890d22f422574c5fa989de22b4c453d6613306306b4e395edcd08849f774c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c8b0802f1af0906a697aa95f09371e4f64f643528bb8534892800da88d047101"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/gemma_8bit.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/gemma_8bit.py",
+      "source_sha256": "f26508c4cacfa7af6a26b4c5554ef3f239e6a638462f7ac673d3dcbc6afb27b0",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "412da5d65f2e28e82f66937634e8b936523906bcd398a43896af5745654ad23a"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/gpu_utils.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/gpu_utils.py",
+      "source_sha256": "8a65b83aaab6861f2f6a948f82d658212bb68a8cb754d77f86af999c7faaa0a0",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1754863fb4ba9122dcc10720064751ea2cae0b7689c43e842ea20f332360dc54"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/hf_hub_utils.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/hf_hub_utils.py",
+      "source_sha256": "7e2aeef5639234a1bb91fb59adeec57b5b382a00dde2efeb767b8284431e5b17",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f7bbc974eccb62316e8f2337e19f81ba514ccd6fb8a65bf53fe240c3616fb4d2"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/model_loader.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/model_loader.py",
+      "source_sha256": "3c5eb31641a933b0b84158370ea350ed4aefa58b2f4d357c0fc070f09783617e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "55b71279addda9de73d0f696914dbe433cdbad1af71f135886d1fefd6fa02413"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/progress.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/progress.py",
+      "source_sha256": "23b2fe31bd962e64ca9220b9bc0fcbae41e98dcdcec6176daed34a5a7cd484fc",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "01f4f66ae7633ef4254b1b56477bce7a53a4c5a75242dcf8dd5b91596d1f9dc2"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/quantization.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/quantization.py",
+      "source_sha256": "d2c7c22fa61228450dde95255dc54a282dc98c98cdc9de6b22008022b8aadb09",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "e82c4e0f0fa1af54c878d3071b9da06f26147aebe9b469739eefc74e5ac85b51"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/segmented_embeddings.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/segmented_embeddings.py",
+      "source_sha256": "15dde2373354ddda1d6e199e0ad3814edb9123335b9863b5c9784e0346658bc8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "16b4dafca9eb550fbb737e8599b3d21fa628ee7b20ef997155f36e81edefb9e0"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/shot_attention.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/shot_attention.py",
+      "source_sha256": "f10f1c26fb95a167faa6ddf5c31bc36d673cf494fc1ae30ddefd3567553cf0e7",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "2cb9452ef0a0345ffca66f57effebfb1a4dcec8421599cfde4997d8267770cc9"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/shot_caption_parser.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/shot_caption_parser.py",
+      "source_sha256": "dcad7f38cef3f939a8c228a21c4b1ef2c23c4a285a08d6766af6f183d160aa29",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "b519bcfd7f0fdb29ccc2009e6732f41acc31baa00338e433cd9b154866080faa"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/timestep_samplers.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/timestep_samplers.py",
+      "source_sha256": "b259182c49cfb16a2180ea14ff1bbfe1005231377db54c1ae79fac7771f9942d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "27ce97a556029cfaa5855669bcb6aa929be3946d522bc049e869d5680354d9a9"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/trainer.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/trainer.py",
+      "source_sha256": "69d971a2fe70edd4cea3f712acd5c426a3f8ae41c4fc5d4acc9c6416d8ba26ea",
+      "changes": "release packaging notice; internal storage prefixes replaced when present; whitespace normalization (AST unchanged)",
+      "release_sha256": "b3e65b7a53feca66870db67e104cb34ef6657d21ecbdf58b7ec94238c60b3b9f"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/training_strategies/__init__.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/training_strategies/__init__.py",
+      "source_sha256": "53e18c2b0ee07a5273bf3a8e4a2cb71ee3cfd71e97c2d8f1ec48e1b5db99f3c0",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "fa99ee2f57738729d5ae9702abd82ffa819b9beda971d7065f5ed83a0ab1e0de"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/training_strategies/audio_ref_only_ic.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/training_strategies/audio_ref_only_ic.py",
+      "source_sha256": "c9d0fa7eedde020e1dd76c6ed7720d868f50b59e407fda2791d92b626291f7cf",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "456647d67f0b37ee966ecbf3f479ef1da013074090c48efa05234babd5be599e"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/training_strategies/base_strategy.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/training_strategies/base_strategy.py",
+      "source_sha256": "54fc3e0402dc298e8af3b4685fadefad38736bcd72cb80a1ccbd611474d268d7",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1f24377c71bb26060ca7275ee7eaf8a7fe73b31b547b33c8514a24d226de1158"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/training_strategies/text_to_video.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/training_strategies/text_to_video.py",
+      "source_sha256": "205eaca43267c5332de93c8a8a2e2a6fd2a1074a8327f81907d61820ac154641",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f6239f0fc33ec2974e2dac7197df8083788e739555c64cae5023cf73cbd30132"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/training_strategies/video_to_video.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/training_strategies/video_to_video.py",
+      "source_sha256": "7a6bd8d21915dd38de76260ad3a2c6fa3fa1548baa8f069b02982db53a8b31ed",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "04fd115388e8bd12e5a801e382fef775e41394cdb6181181a703f9914317ed23"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/utils.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/utils.py",
+      "source_sha256": "b389f3cd370909924a02945fdf90946c22c8021add32c7528bbcacf695353976",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "2b057c4a3a373a340127692ea36d3ecec2164b42fa4eaf46641c04a90911fd69"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/validation_sampler.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/validation_sampler.py",
+      "source_sha256": "234a8bfb21a94a32a2e83466579ac8977e20bb8d0da7676f37a7e019576f69e5",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "bc4947d2af00f741be90e8db5cd1ed71c552e88a8e3263dfed1ddfe2e49099d9"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/video_utils.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/video_utils.py",
+      "source_sha256": "b3f0fdc07264b84fabac0e4cf0a4b27c8c13ca9848330bdc99a0d6c5b62a4992",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "d9a6f595691ccecac2f557c0d2b5970ceef72db0bdde3e568776888feb038e95"
+    },
+    {
+      "path": "packages/ltx-trainer/src/ltx_trainer/visible_speaker_conditioning.py",
+      "source": "generation_source/packages/ltx-trainer/src/ltx_trainer/visible_speaker_conditioning.py",
+      "source_sha256": "36058e2c8094f73acda4916aec9cd6d9bf7ff68495e6bd253537b383eea258a8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "830a3b4bcf8d812afbf584d524b0089fa47894bcd259fe8756d3c212c8da8c38"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/__init__.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/__init__.py",
+      "source_sha256": "254d9d4bdcd932303da60890f2033bf03abe3a24e07d21f8b96e7f97140483bb",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "3b0175b4954aff66d938e2e028329d80232774d5c334755d7386d758bd363382"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/a2v_attention_recorder.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/a2v_attention_recorder.py",
+      "source_sha256": "1d5c6fc6e345111d8695fd621eaedf3db4cb0aea85cc9c3743219b39dfd66255",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ca1d0637be74ce5c5045b2080d9ccdf4b1ccdfa670cc591b793f3be3f1681921"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/a2vid_two_stage.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/a2vid_two_stage.py",
+      "source_sha256": "3cdec838334b1c07b38c6e4d6c56400f15568b8340f1f7b01ece3f3ee0ff6bca",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "0737c92cb0a01f647a24c973b3cad9170bdef74a794bcf8658bb85085bff54df"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/decode_saved_video_latents.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/decode_saved_video_latents.py",
+      "source_sha256": "6d14986bf1324681bc7aec24a986d0416361a54e742b5f8f6f634c1eef55ee67",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "a34b94577dba237dd013748fc9b11975cca33fda85fdea94ee99f5c573660c86"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/distilled.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/distilled.py",
+      "source_sha256": "27650fa9f139ee6b6360e4d807d48a8c36e7702e34fbfb24f2968552e81dfd49",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "abda098be3c0e64116a1a8c9b1af5ed4cc10af7e144c5b4ae1f6367af056abc7"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py",
+      "source_sha256": "a97a6ee78b3928a66a9f9f22deac967946b19c47d65303ef45a69f3368d5f212",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1053c49913c2599002156ccfae825bf83351a4d9075fecfc735eb6966f90fec3"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/keyframe_interpolation.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/keyframe_interpolation.py",
+      "source_sha256": "520e6b147f21b1685668876a69754665aa1beec3808642e720c9ff8e068c29b0",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "96d5642dad22e2667355bfae53de10b902cee329536cf19fc66c6931abb9131c"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/latent_artifacts.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/latent_artifacts.py",
+      "source_sha256": "d3e0fb94d2ba5da6770a9015a9ef988461bdcae4a70fc27bf5824b0d2171bf74",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c3208aa79265eb4acc1e061e2077d8835de756050036fffe2a5acd4b20c9f42f"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/retake.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/retake.py",
+      "source_sha256": "b059b670b3fcaf10eb7e9511ddb2af8141d72d1b6359dd5690eff9e8e7588cd1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "656162fafcb4537b533bc53ea69dd38b030601786478b36a67cc19a0252caa12"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/ti2vid_one_stage.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/ti2vid_one_stage.py",
+      "source_sha256": "421c89d4832cd30e28921e8707d9f65173218bc7cbe12a4e7825206e90a60907",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "6e8ef8f366e8bb5e09d46378952d8d46ee153564bd7bf5547209137965cb1b07"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/ti2vid_two_stages.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/ti2vid_two_stages.py",
+      "source_sha256": "87eb169ae4ec7eaac1a8c4b61e1463946abbaf54864a829133ea6f4a897116b1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "15ce0e4e96bbb4ea2674763660e4ad465de2040f9df308e722ab7b0f0d0c64f2"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/tiv_multi_csv_v4_audio_dual_audio_latent_null.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/tiv_multi_csv_v4_audio_dual_audio_latent_null.py",
+      "source_sha256": "0680bafcf511b59a54236087e907e62de912b35d81d5cc19050fd05edf4c1d13",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "05d275d74e90da8ed3441604348216ec965eb240d7ae893e1c90eee52cf9c8bd"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/tiv_multi_csv_v4_audio_sparse_self_cross.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/tiv_multi_csv_v4_audio_sparse_self_cross.py",
+      "source_sha256": "a8879435e5f5430bc618a51899e6253d7f65687900f9241e8cfdac723399dc9b",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "311f48fe5307edcbb79420fac7a3511dc97c56d0266478ff82cf9a61d804f9d5"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/__init__.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/__init__.py",
+      "source_sha256": "5424fc58be29eca4e343fdc062804580e5fd23a09f5a52775568f10b575992c8",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c231e1a13f2bea79e3541f3c854928ebd2454d9d4ddb73a6e0e59b2c9bd2afd2"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/args.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/args.py",
+      "source_sha256": "77df0cfd1295223a8bf0809d14f8d14d94a91a6769263746cabaee7bec5cfcef",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "8e85e8641fe14195b28969f9bab8d530f023a2ca1dc3e7c1a5b6f7dbcc8d6b14"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/constants.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/constants.py",
+      "source_sha256": "8ceb5be5df621a6c61d9229ffc8b1024d9d9035efbf2ae3b9b2424c8744e7cbd",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "5cbdbc84ffbc81e3b667293fc93a2df7f113fdea7f25da96a742c30dccf7e8ac"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/helpers.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/helpers.py",
+      "source_sha256": "5464364a4c9768bfa4a76139f38363de3b8c2cf0cd85e58ad94cd5aba56ea60f",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ac4e13ecaa6db13fe72fb3887b2d79114f48db1f1158beed24df582153aac903"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/media_io.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/media_io.py",
+      "source_sha256": "ef923d18c1f609bae7e123009cbd4daef4961be13c481f36cd82ef6a2f10d59a",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c621dd38b40f7a2a3bba0e3f0d94264926b71fa9882f4749accdf63d14f9e7f8"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/model_ledger.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/model_ledger.py",
+      "source_sha256": "5d13246c56a86257a107bf220178457493ab05dff261d6514394877ab065ac14",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "eb88339e27762d76923df347fc7563862a92f1e62af37366e9dcd5c30eac3cd3"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/res2s.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/res2s.py",
+      "source_sha256": "c4c17d9a3fb9c656977c8610447eddf2a456692c8a1cac345c2547de1e5dd419",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "287d92c65fb54119f75a999635d09949d159fad886bcb3410a16d7062124fc8b"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/samplers.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/samplers.py",
+      "source_sha256": "2fb572d2fce06321f1b196a1ad9e0e80fa20efeeaae4ee45dc25f147862f3ad1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1a71f26287bf8c45d3d34ae56bd2fc63559d6178518d210f3921c9c536999602"
+    },
+    {
+      "path": "packages/ltx-pipelines/src/ltx_pipelines/utils/types.py",
+      "source": "generation_source/packages/ltx-pipelines/src/ltx_pipelines/utils/types.py",
+      "source_sha256": "8a4c8dd15f432e42a4f3e2066a498d6d16c77feecbef939610104918f0b6b8f3",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "835dd6fee3f6a2567c95e1d3099820cba8bb81722fed81b7c248a41f77f3380c"
+    },
+    {
+      "path": "packages/ltx-core/pyproject.toml",
+      "source": "generation_source/packages/ltx-core/pyproject.toml",
+      "source_sha256": "512e5519b89aff823394415142b281e34c3cc45a45260a3e7d0a94d2a194a888",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "400beff70c01cf9682a5b3af8e4e31f1d37fbe27a5d46f0a17b86608b70322b1"
+    },
+    {
+      "path": "packages/ltx-pipelines/pyproject.toml",
+      "source": "generation_source/packages/ltx-pipelines/pyproject.toml",
+      "source_sha256": "b6ea8c88a00702fcfbb8361c505470eb9a057cbfd525aabd79f8ade832239faf",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "166c11afb5873830c075e4e90df29eefefc52e51f08eb87f41ed924a435471d9"
+    },
+    {
+      "path": "packages/ltx-trainer/pyproject.toml",
+      "source": "generation_source/packages/ltx-trainer/pyproject.toml",
+      "source_sha256": "75cdd04d4c129f0bb0b81cf3c86cb0be42a367f493626731880cc3f449afcd12",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "db96a9815ad5114b8a9047842b39110d70d0111a45233fc1763b3d54b0f9cd00"
+    },
+    {
+      "path": "pyproject.toml",
+      "source": "generation_source/pyproject.toml",
+      "source_sha256": "cba99248f57ebdde80df2912c17c9fed6be7f93614d6943a9a3beb3a51d5fde2",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1ca20ed7653a92096f0ecf9e507f74ad2a6d25517d5f350c9f50b9c4fd5c4590"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/train.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/train.py",
+      "source_sha256": "989ef8b8cf07320aab84d0b495e2d47c493eb2948c87a15ae5ec9e42e0f8a34d",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "873da8b6223d6ad1fa296604f0714e44150812063329179bec1ab6c3b474e459"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/process_dataset.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/process_dataset.py",
+      "source_sha256": "31d5db3d7db7348373e2d9da9be61e62758541349ff5ed8bbec892b9ad14c145",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "942a9f9c881c52e235f32dd8bceae6971c5fca1248848fc704265e4243811d88"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/process_captions.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/process_captions.py",
+      "source_sha256": "f139ee7bde90e8f5c3990e4624cacab7dcbb77821562573dbb0c3cb2881c38e7",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "34531872a2b9e737b5872f9e732c77a21cc13d8ec72e9830b2185a1f34c34d35"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/process_videos.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/process_videos.py",
+      "source_sha256": "eca694c7c35ba5ca0dc90e9b893b04ba7ff1160085ae58312d2ae4b3b5f45ce2",
+      "changes": "release packaging notice; internal storage prefixes replaced when present; whitespace normalization (AST unchanged)",
+      "release_sha256": "00213d10f1426205bd7413bfc4bfb2d38910d3783a8ae2925b78df154995f299"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/decode_latents.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/decode_latents.py",
+      "source_sha256": "a907f884b144d97cf8775a32eca19acea29ce69b0b80cd05e44eb24998ccea19",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "b1ef89c66928fe5f87053b244a8d86e58d070d3b08f56fbbd4a4c5cb05720edb"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/split_scenes.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/split_scenes.py",
+      "source_sha256": "82b3ce0d15f89bbe989a52bfc946194a27d5ea5930a867f071f5fb41213e3f8c",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "1005a5ddade4ecf651d1de4307cece36a3720fd776cec9fbeff1cc89eeb905df"
+    },
+    {
+      "path": "packages/ltx-trainer/scripts/caption_videos.py",
+      "source": "generation_source/packages/ltx-trainer/scripts/caption_videos.py",
+      "source_sha256": "1a207f40cf31a77dd6e8f1173d0e69835f1d95e337b9c9474c197e981c8c27b6",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "ce749b9924f5f00798ee7faae62832d4d314d1a7429b246bbd71f763c6a65406"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/ddp.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/ddp.yaml",
+      "source_sha256": "27379bdce0b924d33abc488e1a311f1608847aa2b2bcd38e9a64a9763ab4e8a3",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c44fe2dbf8f71320e9c553e398e5791be5aa1bb981e5c28d4235085c6fcf9ec5"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/ddp_32.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/ddp_32.yaml",
+      "source_sha256": "4fc96b8e4a2a34e570e67109216224d917422ebff26d989651d433ebb8bace3f",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4da6ab59fad6c3feffb118d2af9b77e1cf34cb4938b402a1079e02a345c8c31e"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/ddp_4.yml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/ddp_4.yml",
+      "source_sha256": "663ff83bf89100b9bd9ba65c09c9768be0031027cb6c337620b51d7035c59519",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "398befedf0f32b94405af662c306628190e77d582da8a73f93d2dd065664a8c1"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/ddp_6.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/ddp_6.yaml",
+      "source_sha256": "af860d7de141ced2d232601c83e4d68edd37543c0ce60cf21a5aee2238476c8e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "41d4788d2114abfa0c28717b5aecf3beb7cb20776360249ec112253a12843053"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/ddp_compile.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/ddp_compile.yaml",
+      "source_sha256": "b5efdf89bebe39522688ec87b0a8108ccac02ede837ff21e49be0232b00d340e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "9cfcb108b5eb8e7a48fb43cba1f46f54704d0d82d4ae23ffc74512e22e1b76c2"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/fsdp.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/fsdp.yaml",
+      "source_sha256": "94923e07cf95023cf9ccb18b07c7244d819ea09fe7a94b30a3be64feb73ddabf",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "9df660f57dfe2c5c3584c81555f284c719d995d9f069046ab7f32c330bb198f3"
+    },
+    {
+      "path": "packages/ltx-trainer/configs/accelerate/fsdp_compile.yaml",
+      "source": "generation_source/packages/ltx-trainer/configs/accelerate/fsdp_compile.yaml",
+      "source_sha256": "dd5600ef9cf9a072ae5c2339a12c3eaee4b2763c6df36371466f54ec22c029f2",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "f49e62b27a320e9918d3a249b7978e6330f271b990ce4a2fe48c200a4d7ea437"
+    },
+    {
+      "path": "packages/ltx-core/tests/test_a2v_temporal_null.py",
+      "source": "generation_source/packages/ltx-core/tests/test_a2v_temporal_null.py",
+      "source_sha256": "33648050f91b70765f5216e897c4a64e92549519c801084f7fd4f441b4c66bcf",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "84efc350e24be0e9f2e3185cd27c44ff24ae7ac8eac68442e0125c44a23b802c"
+    },
+    {
+      "path": "packages/ltx-core/tests/test_visible_speech_a2v_conditioning.py",
+      "source": "generation_source/packages/ltx-core/tests/test_visible_speech_a2v_conditioning.py",
+      "source_sha256": "14db04b83f4b1acdb9950e57af6a6461c385fc83d16bcd8c48331c4a37e1c6e5",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c18842c942fc894ebaff11a55c89ce3d6e42e5d1d8630853385354c2313f6b8d"
+    },
+    {
+      "path": "packages/ltx-core/tests/test_fuse_loras.py",
+      "source": "generation_source/packages/ltx-core/tests/test_fuse_loras.py",
+      "source_sha256": "1034616cb1609d5fe2c86c488cbaccb7293f99222417b9fdec3c18015f28e4a1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "75b49d3b70e703ded50acfa8959e34544afaf9c202840128d860207a87a0c2d0"
+    },
+    {
+      "path": "packages/ltx-core/tests/test_single_gpu_model_builder.py",
+      "source": "generation_source/packages/ltx-core/tests/test_single_gpu_model_builder.py",
+      "source_sha256": "6b25e19b8b09ef1b98758f3d2f5bb7e5844e304cb1c5568b10a7e3bfe83e9f78",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "4bde3384453f3142651c3b3b3bac87b5ea01204d04e479ecfaa364b0bb51abb6"
+    },
+    {
+      "path": "packages/ltx-pipelines/tests/test_a2v_offscreen_speech_gate.py",
+      "source": "generation_source/packages/ltx-pipelines/tests/test_a2v_offscreen_speech_gate.py",
+      "source_sha256": "d2cc62d4fc304c48d8b0ecc52ac4cb12ea3609e23bba5aa964ca0b7ae914e560",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "187f6182f04f7464c4313e09717ba240cc78eaacac2047ac03d2ff3c4319654a"
+    },
+    {
+      "path": "packages/ltx-pipelines/tests/test_visible_speech_state_inference.py",
+      "source": "generation_source/packages/ltx-pipelines/tests/test_visible_speech_state_inference.py",
+      "source_sha256": "52dbf578909797c8433f7a8082bb603a078d3f22fb5dcdcd0dd2ed0b1464d86e",
+      "changes": "release packaging notice; internal storage prefixes replaced when present; whitespace normalization (AST unchanged)",
+      "release_sha256": "afb3563c8538737f1e705ac7eb37146d0daed6792db7620a4f481212ececeee9"
+    },
+    {
+      "path": "packages/ltx-pipelines/tests/test_latent_artifacts.py",
+      "source": "generation_source/packages/ltx-pipelines/tests/test_latent_artifacts.py",
+      "source_sha256": "dcc8ec21a05a1e3f4fff396a3f367548d2577f063d7de39f8b41d3f748f1ebec",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "c7d9a081241d5b9aceeaddae42fb62e11414224e1fd7a220d7c4edd1fa3a47fc"
+    },
+    {
+      "path": "packages/ltx-trainer/tests/test_visible_speaker_conditioning.py",
+      "source": "generation_source/packages/ltx-trainer/tests/test_visible_speaker_conditioning.py",
+      "source_sha256": "67583f7d082eaa7891958d5cc729a5b516bfcf5d8690e3946a481b2eeb399eb1",
+      "changes": "release packaging notice; internal storage prefixes replaced when present",
+      "release_sha256": "cd0db2fd5d84f114a5fe6b5abd376e23880e98bb67d51818dc7e00d80dd4f6fd"
+    },
+    {
+      "path": "configs/train_15s.yaml",
+      "source": "release_configs/15s_training_config.yaml",
+      "source_sha256": "4b0494f2832de59ecf5ed16ff469657e301be9268cca4100667e5923f980921c",
+      "release_sha256": "b89d8ed596bccf5bff69e45a2263ce7015ae9a1f8855778229ec9f78ff7605b6",
+      "changes": "actual training configuration; checkpoint/data/output paths normalized, Python tuple tag converted to YAML sequence"
+    },
+    {
+      "path": "configs/train_60s.yaml",
+      "source": "release_configs/60s_training_config.yaml",
+      "source_sha256": "d58c2b57854ab93483ed5e698c2c1fd36280b1981fe524883f797c6a8e2d9864",
+      "release_sha256": "068e90c33c895a3ec6abd0e76c4147d7dbbb61fdf3ef47ae39f65465c1b98d48",
+      "changes": "actual training configuration; checkpoint/data/output paths normalized, Python tuple tag converted to YAML sequence"
+    },
+    {
+      "path": "run_15s.sh",
+      "source": "run_15s.sh",
+      "source_sha256": "b2ab82620205b15d411823844b54728b293f199e92ea9f0f29910d570383962b",
+      "release_sha256": "b2ab82620205b15d411823844b54728b293f199e92ea9f0f29910d570383962b",
+      "changes": "portable checkpoint defaults, single source root, real input validation, current revision provenance and shell formatting"
+    },
+    {
+      "path": "run_60s.sh",
+      "source": "run_60s.sh",
+      "source_sha256": "c1b47c4f72710bf536d7b122aedf4483ff8c5dabe7c21b3d1040fa7ec1453ae7",
+      "release_sha256": "c1b47c4f72710bf536d7b122aedf4483ff8c5dabe7c21b3d1040fa7ec1453ae7",
+      "changes": "portable checkpoint defaults, single source root, real input validation, current revision provenance and shell formatting"
+    },
+    {
+      "path": "run_multishot.sh",
+      "source": "run_multishot.sh",
+      "source_sha256": "9b33467b80361833b06d98acb9f5e5f0488c0e8c9d3d32e0cdc605d9da31aa07",
+      "release_sha256": "00abd1d2ccbc351e44322520b62008ea47d3fcef89bde99394317706f6e449b7",
+      "changes": "portable checkpoint defaults, single source root, real input validation, current revision provenance and shell formatting"
+    }
+  ]
+}

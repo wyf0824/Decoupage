@@ -1,0 +1,175 @@
+# Modified for Decoupage release packaging (2026-10-30); see NOTICE and docs/SOURCE_MANIFEST.json.
+acceleration:
+  load_text_encoder_in_8bit: false
+  mixed_precision_mode: bf16
+  quantization: null
+checkpoints:
+  interval: 100
+  keep_last_n: -1
+  precision: bfloat16
+data:
+  num_dataloader_workers: 4
+  preprocessed_data_root: data/preprocessed_15s
+  shot_selection: multi
+flow_matching:
+  timestep_sampling_mode: shifted_logit_normal
+  timestep_sampling_params: {}
+hub:
+  hub_model_id: null
+  push_to_hub: false
+lora:
+  alpha: 32
+  dropout: 0.0
+  rank: 32
+  target_modules:
+  - attn1.to_k
+  - attn1.to_q
+  - attn1.to_v
+  - attn1.to_out.0
+  - attn2.to_k
+  - attn2.to_q
+  - attn2.to_v
+  - attn2.to_out.0
+  - ff.net.0.proj
+  - ff.net.2
+  - audio_attn1.to_k
+  - audio_attn1.to_q
+  - audio_attn1.to_v
+  - audio_attn1.to_out.0
+  - audio_attn2.to_k
+  - audio_attn2.to_q
+  - audio_attn2.to_v
+  - audio_attn2.to_out.0
+  - audio_ff.net.0.proj
+  - audio_ff.net.2
+  - audio_to_video_attn.to_k
+  - audio_to_video_attn.to_q
+  - audio_to_video_attn.to_v
+  - audio_to_video_attn.to_out.0
+  - video_to_audio_attn.to_k
+  - video_to_audio_attn.to_q
+  - video_to_audio_attn.to_v
+  - video_to_audio_attn.to_out.0
+  trainable_modules: null
+model:
+  load_checkpoint: checkpoints/joint-av-step6900.safetensors
+  model_path: checkpoints/ltx-2.3-22b-dev.safetensors
+  text_encoder_path: checkpoints/gemma
+  training_mode: lora
+optimization:
+  batch_size: 1
+  enable_gradient_checkpointing: true
+  gradient_accumulation_steps: 1
+  learning_rate: 5.0e-05
+  max_grad_norm: 1.0
+  optimizer_type: adamw
+  scheduler_params: {}
+  scheduler_type: linear
+  steps: 10000
+output_dir: outputs/train_15s
+seed: 42
+training_strategy:
+  audio_latents_dir: audio_latents
+  audio_loss_weight: 0.5
+  audio_ref_attention_bias: 0.0
+  audio_ref_conditioning_mode: additive
+  audio_ref_late_cross_speaker_bias: -6.0
+  audio_ref_mask_schedule: none
+  audio_ref_mask_switch_ratio: 0.5
+  audio_ref_mel_conditioning_mode: prepend
+  audio_ref_mel_contrastive_loss_weight: 0.0
+  audio_ref_mel_contrastive_temperature: 0.07
+  audio_ref_mel_feature_dim: 100
+  audio_ref_mel_init_scale: 0.0
+  audio_ref_mel_loss_mask_mode: speech
+  audio_ref_mel_mask_max_ratio: 0.0
+  audio_ref_mel_mask_min_ratio: 0.0
+  audio_ref_mel_max_visible_tokens: 0
+  audio_ref_mel_min_visible_tokens: 0
+  audio_ref_mel_routing: none
+  audio_ref_mels_dir: audio_ref_mels
+  audio_self_attn_mask_schedule: constant
+  audio_self_attn_mask_switch_ratio: 0.5
+  audio_text_conditions_dir: conditions_audio_local_only
+  av_cross_attn_mask_schedule: constant
+  av_cross_attn_mask_switch_ratio: 0.5
+  cross_attn_mask_schedule: constant
+  cross_attn_mask_switch_ratio: 0.5
+  cross_attn_mask_value: -10000.0
+  enable_shifted_pair_head_mask: false
+  first_frame_conditioning_p: 0.5
+  full_attention_heads: false
+  full_attention_paired_mask: false
+  keep_current_only_heads: false
+  max_audio_speakers: 8
+  max_ref_audio_tokens: 64
+  name: text_to_video
+  ref_audio_dropout: 0.25
+  ref_audio_metadata_path: null
+  ref_condition_full_p: 0.0
+  ref_condition_ref_forced_p: 0.0
+  ref_condition_text_fallback_p: 0.0
+  shifted_pair_head_ratio: 0.5
+  shifted_pair_num_heads: 32
+  skip_av_cross_attention: false
+  use_audio_av_speaker_conditioning: false
+  use_audio_ref_conditioning: false
+  use_audio_ref_mel_conditioning: false
+  use_audio_ref_mel_loss_mask: true
+  use_audio_sparse_self_attention: false
+  use_audio_speaker_conditioning: false
+  use_audio_text_local_only_embeddings: false
+  use_av_mask_cross_attention: false
+  use_shot_sparse_attention: false
+  use_sparse_cross_attention: true
+  use_sparse_self_attention: false
+  use_video_av_visible_role_set_conditioning: false
+  use_video_av_visible_speaker_conditioning: false
+  use_video_causalcine_teacher_forcing: false
+  use_video_first_frame_summary_attention: false
+  use_video_sparse_self_attention: false
+  video_causalcine_chunk_size: 3
+  video_first_frame_summary_attention_mode: bidirectional
+  video_first_frame_summary_previous_window_frames: 0
+  video_loss_weight: 1.0
+  visible_roles_metadata_path: null
+  with_audio: true
+validation:
+  frame_rate: 25.0
+  generate_audio: true
+  guidance_scale: 4.0
+  images: null
+  include_reference_in_output: false
+  inference_steps: 50
+  interval: null
+  negative_prompt: worst quality, inconsistent motion, blurry, jittery, distorted
+  prompts: []
+  reference_downscale_factor: 1
+  reference_videos: null
+  seed: 42
+  skip_initial_validation: true
+  stg_blocks:
+  - 29
+  stg_mode: stg_av
+  stg_scale: 1.0
+  video_dims:
+  - 960
+  - 544
+  - 97
+  videos_per_prompt: 1
+wandb:
+  enabled: false
+  entity: null
+  log_validation_videos: false
+  project: ltx-2-trainer
+  tags:
+  - ltx2
+  - lora
+  - full-video-self-attention
+  - no-role-conditioning
+  - joint-all-lora
+  - from-joint-s6900
+  - batch1-ga1
+  - 16gpu
+  - 10k
+  - noval
