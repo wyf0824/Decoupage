@@ -14,7 +14,7 @@ and uses character tags to track who is in the frame and who is speaking.
 > **Model weights** · Download the [15-second LoRA](https://huggingface.co/ywangpa/Decoupage/resolve/main/decoupage-15s-step6000.safetensors)
 > or the [60-second LoRA](https://huggingface.co/ywangpa/Decoupage/resolve/main/decoupage-60s-step3100.safetensors)
 > from Hugging Face for the example you want to run. You can validate both
-> screenplays with Python alone.
+> screenplays on CPU without downloading the weights.
 
 ## A cut and a line of dialogue
 
@@ -32,23 +32,20 @@ The camera cuts at **5 s**, but the second engineer only starts speaking at **6 
 **Dual-schedule temporal cross-attention** lets visual descriptions follow shot
 boundaries while speech follows its own start and end times. **Directorial Lip-sync**
 uses the visible speaker state to decide when speech should drive mouth motion.
-During off-screen dialogue, the `nullkv` route supplies audio keys and values from
-a parallel no-speech condition to the video stream. The original audio stream
-still produces the soundtrack.
+This lets the audience hear an off-screen speaker while the camera stays on
+the listener.
 
-## Try the examples on CPU
+## Check the examples on CPU
 
-Run commands from the repository root. These checks validate CSV structure,
-sample IDs, required prompt fields, and cut positions. They do not load the model.
+Run the following commands from the repository root to check the example
+screenplays, sample IDs, prompt fields, and shot boundaries.
 
 ```bash
-python3 scripts/validate_inputs.py examples/demo_15s.csv 15 nullkv
-python3 scripts/validate_inputs.py examples/demo_60s.csv 60 native
+python3 -m pip install pytest PyYAML
+python3 -m pytest tests -q
 ```
 
-Each example should print `Validated 1 input rows`. To run the full CPU test
-suite, install `pytest` and `PyYAML`, then run `python3 -m pytest tests -q`.
-The launcher tests substitute a mock for GPU inference.
+The tests check the launcher arguments without loading the model.
 
 ## Generate a video
 
@@ -94,10 +91,10 @@ when switching durations.
 
 ### 3. Choose a duration
 
-| Example | Frames at 16 fps | LoRA | Default route | Output |
-| --- | ---: | --- | --- | --- |
-| [15 s](examples/demo_15s.csv) | 241 | Step 6000 | `nullkv` | `outputs/demo_15s/videos/workshop_15s.mp4` |
-| [60 s](examples/demo_60s.csv) | 961 | Step 3100 | `native` | `outputs/demo_60s/videos/workshop_60s.mp4` |
+| Example | Frames at 16 fps | LoRA | Output |
+| --- | ---: | --- | --- |
+| [15 s](examples/demo_15s.csv) | 241 | Step 6000 | `outputs/demo_15s/videos/workshop_15s.mp4` |
+| [60 s](examples/demo_60s.csv) | 961 | Step 3100 | `outputs/demo_60s/videos/workshop_60s.mp4` |
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 bash run_15s.sh examples/demo_15s.csv outputs/demo_15s
@@ -110,19 +107,6 @@ to override the step count, seed, or Python executable. The 60-second launcher
 saves the latents and audio, exits the diffusion process, then decodes video in
 64-frame tiles with a 24-frame overlap.
 
-### 4. Compare lip-sync behavior
-
-For the same 15-second screenplay, compare the default run above with native
-audio-video attention. Watch the listener between 6 and 10 seconds. Both runs
-use the same LoRA. The `native` route keeps the standard audio-to-video connection.
-
-```bash
-ROUTE=native CUDA_VISIBLE_DEVICES=0 bash run_15s.sh examples/demo_15s.csv outputs/native_15s
-```
-
-To enable the visibility-aware route on the longer example, use
-`ROUTE=nullkv` with the 60-second launcher.
-
 ## Write your own screenplay
 
 Copy an example CSV and keep its header. Each row generates one video.
@@ -130,9 +114,9 @@ Use a CSV writer or spreadsheet editor to preserve multiline fields and quoted c
 
 | Field | What to write |
 | --- | --- |
-| `id` | Unique filename stem of up to 128 characters. Start with a letter or digit and use ASCII letters, digits, underscores, or hyphens. |
+| `id` | A unique name for the output file, such as `workshop_15s`. |
 | `text_prompt` | A scene description under `[VISUAL]`, numbered shots, timed `[SPEECH]` lines, and `[SOUND]` for ambience. |
-| `visible_speech_state_prompt` | Required for `nullkv`. Start with a copy of the structured prompt. Tag only visible characters in each shot description. |
+| `visible_speech_state_prompt` | Start with a copy of the structured prompt. Tag only visible characters in each shot description. |
 | `timestamp` | Optional audio boundaries in seconds. Leave blank when the timed prompt supplies the boundaries. |
 | `shot_cut_frames` | Increasing frame indices at 16 fps. The value `"80,160"` places cuts at 5 and 10 seconds. |
 

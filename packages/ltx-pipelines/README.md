@@ -1,5 +1,5 @@
 # ltx-pipelines
 
-Native AV, selective null-K/V, and saved-latent decoding pipelines for Decoupage.
+Multi-shot audio-video generation and tiled video decoding for Découpage.
 
 See the repository README, LICENSE and NOTICE for setup and attribution.
