@@ -2,7 +2,7 @@
 
 **Directorial Audio-Visual Control for Long Multi-Shot Video Generation**
 
-[Paper](https://arxiv.org/abs/2611.18866) · [Project page](https://wyf0824.github.io/decoupage/) · [Video comparisons](https://wyf0824.github.io/decoupage/supplementary/#comparison) · [Training](docs/TRAINING.md) · [Citation](#citation)
+[Paper](https://arxiv.org/abs/2611.18866) · [Project page](https://wyf0824.github.io/decoupage/) · [Hugging Face weights](https://huggingface.co/ywangpa/Decoupage) · [Video comparisons](https://wyf0824.github.io/decoupage/supplementary/#comparison) · [Training](docs/TRAINING.md) · [Citation](#citation)
 
 Yifan Wang, Hao Ouyang, Qiuyu Wang, Yihao Meng, Wen Wang, Zeyue Tian, Yichong Lu, Hanlin Wang, Qingyan Bai, Zichen Liu, Yujun Shen, and Qifeng Chen
 
@@ -11,10 +11,10 @@ Découpage lets you write that cut and that line on separate timelines, then
 generates video and sound together. It builds on [LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3)
 and uses character tags to track who is in the frame and who is speaking.
 
-> **Availability** · This repository includes inference and training code, configurations,
-> and two example screenplays. Generation requires a separate Découpage LoRA for
-> the chosen duration. No weights are bundled. You can inspect and validate the
-> examples with Python alone.
+> **Model weights** · Download the [15-second LoRA](https://huggingface.co/ywangpa/Decoupage/resolve/main/decoupage-15s-step6000.safetensors)
+> or the [60-second LoRA](https://huggingface.co/ywangpa/Decoupage/resolve/main/decoupage-60s-step3100.safetensors)
+> from Hugging Face for the example you want to run. You can validate both
+> screenplays with Python alone.
 
 ## A cut and a line of dialogue
 
@@ -69,8 +69,16 @@ python -m pip install -e ./packages/ltx-core -e ./packages/ltx-pipelines -e ./pa
 
 Get the [LTX-2.3 22B dev checkpoint](https://huggingface.co/Lightricks/LTX-2.3/tree/main)
 and the [Gemma 3 text encoder](https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized).
-Keep the Gemma configuration, tokenizer, and weights together. Add the adapter
-for the duration you plan to generate. See [checkpoint sizes and SHA-256 hashes](docs/CHECKPOINTS.md).
+Keep the Gemma configuration, tokenizer, and weights together. Download the
+[Découpage adapters from Hugging Face](https://huggingface.co/ywangpa/Decoupage)
+with the CLI. Run only the command for the duration you need.
+
+```bash
+hf download ywangpa/Decoupage decoupage-15s-step6000.safetensors --local-dir checkpoints
+hf download ywangpa/Decoupage decoupage-60s-step3100.safetensors --local-dir checkpoints
+```
+
+See [checkpoint sizes and SHA-256 hashes](docs/CHECKPOINTS.md) to verify your download.
 
 ```text
 checkpoints/
